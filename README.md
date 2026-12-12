@@ -76,6 +76,13 @@ teaching showcase. No abstract or code from the talk was available. This is an
 independent design and implementation built from the title's idea: grade complexity, not only
 correctness. The example submissions are original and are not course assignments.
 
+### People and resources
+
+- **Sven Simikin** (Teaching Associate, Computer Science, NYU): the idea of grading complexity, from the talk title above.
+- **Prof. Yik-Cheung (Wilson) Tam** (Computer Science, NYU): the Data Structures course whose complexity analysis this tool practices.
+- **Models and runtime:** local models served with [Ollama](https://ollama.com): Meta's Llama 3.1 8B ("Built with Llama", used under the Llama 3.1 Community License).
+- **Development:** built with [Claude Code](https://claude.com/claude-code) (Anthropic) as an AI pair programmer.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
